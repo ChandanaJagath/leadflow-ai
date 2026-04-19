@@ -1,5 +1,21 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Setup
+
+1. Copy `.env.example` to `.env`
+2. Fill environment variables
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Run development server
+
+```bash
+npm run dev
+```
+
 ## Getting Started
 
 First, run the development server:
